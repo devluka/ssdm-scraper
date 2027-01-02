@@ -1,12 +1,17 @@
 {
-  "generated_at": "2027-01-02T10:51:07.345226+09:00",
+  "generated_at": "2027-01-02T23:45:08.644863+09:00",
   "sources": [],
   "recent_errors": [],
   "trend_7d": [
     {
       "source_key": "bizinfo",
       "date": "2027-01-01",
-      "count": 1000
+      "count": 763
+    },
+    {
+      "source_key": "bizinfo",
+      "date": "2027-01-02",
+      "count": 237
     }
   ]
 }
